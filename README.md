@@ -115,11 +115,18 @@ A machine learning application that predicts credit card approval eligibility us
 
 ---
 
+
 ### 📊 GitHub Analytics
 
-\<p align="center">   \<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=akshay002-ln&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=akshay002-ln\&show_icons=true\&theme=tokyonight\&hide_border=true)" alt="GitHub Stats" />   \<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshay002-ln&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akshay002-ln\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Top Languages" /> \</p>
+<p align="center">
+  <img width="48%" src="./profile/stats.svg" alt="GitHub Stats" />
+  <img width="48%" src="./profile/top-langs.svg" alt="Top Languages" />
+</p>
 
-\<p align="center">   \<img width="60%" src="[https://streak-stats.demolab.com?user=akshay002-ln&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akshay002-ln\&theme=tokyonight\&hide_border=true)" alt="GitHub Streak" /> \</p>
+<p align="center">
+  <img width="60%" src="https://streak-stats.demolab.com?user=akshay002-ln&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
 
 
 ---
