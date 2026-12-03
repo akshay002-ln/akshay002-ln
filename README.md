@@ -1,147 +1,83 @@
-# Hi 👋, I'm Chatla Akshay
+\<!-- Profile Header -->
 
-### Full Stack Developer | Backend Developer | AWS Cloud Enthusiast
+\<h1 align="center">Hi 👋, I'm Chatla Akshay\</h1>
+\<h3 align="center">Full Stack Developer | Backend Developer | Cloud Enthusiast\</h3>
 
-I'm an Information Technology undergraduate (2027) passionate about building full-stack applications, developing backend systems, and exploring cloud technologies.
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00C7FF&center=true&vCenter=true&width=600&lines=Full+Stack+Developer;Backend+Developer;Java+%26+JavaScript+Enthusiast;AWS+Cloud+Learner;Building+Real-World+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00C7FF\&center=true\&vCenter=true\&width=600\&lines=Full+Stack+Developer;Backend+Developer;Java+%26+JavaScript+Enthusiast;AWS+Cloud+Learner;Building+Real-World+Projects)" alt="Typing SVG" />
+\</p>
 
-- 🎓 Pursuing **B.Tech in Information Technology**
-- 💻 Interested in **Software Engineering, Backend Development, and Cloud Computing**
-- ☁️ Hands-on experience with **AWS, Flask, Node.js, Express.js, and MongoDB**
-- 🚀 Built projects involving REST APIs, authentication, database management, and application development
-- 🏅 **AWS Certified Cloud Practitioner**
-- 🌱 Continuously improving my skills in Data Structures, Algorithms, and Software Engineering
-
----
-
-## 👨‍💻 About Me
-
-I'm an aspiring software developer with hands-on experience through academic projects and an AWS Cloud Computing internship at SmartBridge Academy.
-
-I have worked on full-stack applications and cloud-based solutions, gaining practical experience in backend development, REST API integration, database operations, authentication, testing, debugging, and deployment.
-
-I enjoy solving real-world problems through technology and learning new tools and frameworks to build reliable and scalable applications.
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=akshay002-ln&label=Profile%20Views&color=0e75b6&style=flat](https://komarev.com/ghpvc/?username=akshay002-ln\&label=Profile%20Views\&color=0e75b6\&style=flat)" alt="Profile views" />
+&#x20; \<img src="[https://img.shields.io/github/followers/akshay002-ln?label=Followers&style=social](https://img.shields.io/github/followers/akshay002-ln?label=Followers\&style=social)" alt="GitHub followers" />
+\</p>
 
 ---
 
-## 🛠️ Technical Skills
+### 👨‍💻 About Me
 
-### Programming Languages
-- Java
-- Python
-- C
-- JavaScript
-
-### Frontend Development
-- HTML5
-- CSS3
-- Angular
-- React.js
-
-### Backend Development
-- Node.js
-- Express.js
-- Flask
-- REST APIs
-- JWT Authentication
-
-### Databases
-- MongoDB
-- MySQL
-- AWS DynamoDB
-
-### Cloud & Tools
-- AWS EC2
-- AWS SNS
-- AWS CloudWatch
-- Git
-- GitHub
-- Postman
-
-### Core Computer Science
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
+- 🎓 B.Tech Information Technology student — **2027**
+- 💻 Interested in Full Stack Development and Backend Engineering
+- ☁️ Experienced with AWS cloud services and backend applications
+- 🔭 Building practical applications using Java, JavaScript, Node.js and Flask
+- 🌱 Currently strengthening my skills in DSA, system design and cloud technologies
+- 🏅 AWS Certified Cloud Practitioner
+- ⚡ I enjoy turning ideas into working applications
 
 ---
 
-## 💼 Internship Experience
+### 🛠️ Languages and Tools
 
-### AWS Cloud Computing Virtual Intern
-**SmartBridge Academy | January 2026 – March 2026**
-
-Worked on **Stocker – A Cloud-Based Stock Trading Application**.
-
-- Developed backend functionality using Flask and Python.
-- Worked with AWS DynamoDB for storing application data.
-- Implemented stock trading, portfolio tracking, and transaction management features.
-- Used AWS EC2 for application deployment.
-- Worked with AWS SNS for notifications and CloudWatch for monitoring.
-- Gained practical experience in cloud-based application development.
+\<p align="left">
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,python,c,js,html,css,angular,react,nodejs,express,flask,mongodb,mysql,aws,git,github,postman&perline=9](https://skillicons.dev/icons?i=java,python,c,js,html,css,angular,react,nodejs,express,flask,mongodb,mysql,aws,git,github,postman\&perline=9)" />
+\</p>
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
-### 1. ReFoodify – Community-Based Food Waste Management Platform
-
-**Tech Stack:** React Native, React.js, Node.js, Express.js, MongoDB Atlas, JWT
-
-- Developed a platform focused on reducing food waste by connecting food providers and organizations.
-- Implemented QR-based meal validation and tracking.
-- Built role-based dashboards for Admin, Restaurants, and NGOs.
-- Developed REST APIs for user management, feedback, rewards, and activity tracking.
-- Implemented gamification features such as points, badges, and leaderboards.
-
-🔗 [View Repository](https://github.com/akshay002-ln/-ReFoodify-A-Community---Based-Gamified-Approach-To-Combat-Food-Waste-)
-
-### 2. ShopSmart – Digital Grocery Store
-
-**Tech Stack:** Angular, Node.js, Express.js, MongoDB, JWT
-
-- Developed a full-stack grocery shopping application.
-- Implemented product, category, inventory, and order management.
-- Built REST APIs for frontend-backend communication.
-- Implemented authentication and role-based access control.
-- Worked on database operations and query optimization.
-
-🔗 [View Repository](https://github.com/akshay002-ln/ShopSmart-Your-Digital-Grocery-Store-Experience)
-
-### 3. Stocker – Cloud-Based Stock Trading Application
-
-**Tech Stack:** Python, Flask, AWS EC2, DynamoDB, AWS SNS, CloudWatch
-
-- Worked on a cloud-based stock trading application during my internship.
-- Developed backend functionality for trading and portfolio management.
-- Used DynamoDB for data storage.
-- Worked with AWS services for deployment, notifications, and monitoring.
-
-🔗 [View Repository](https://github.com/akshay002-ln/Stocker-A-Cloud-based-stock-trading-application-using-Flask-and-AWS)
+| Project                                                                                                             | Description                                                                       | Technologies                            |
+| ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------- |
+| [ReFoodify](https://github.com/akshay002-ln/-ReFoodify-A-Community---Based-Gamified-Approach-To-Combat-Food-Waste-) | Community-based food waste management with QR validation and gamification         | React Native, Node.js, Express, MongoDB |
+| [ShopSmart](https://github.com/akshay002-ln/ShopSmart-Your-Digital-Grocery-Store-Experience)                        | Full-stack grocery shopping platform with product, inventory and order management | Angular, Node.js, Express, MongoDB      |
+| [Stocker](https://github.com/akshay002-ln/Stocker-A-Cloud-based-stock-trading-application-using-Flask-and-AWS)      | Cloud-based stock trading application with portfolio and transaction management   | Python, Flask, AWS, DynamoDB            |
+| [Credit Card Approval Prediction](https://github.com/akshay002-ln/Credit_Card_Approval_Prediction)                  | Machine learning project for predicting credit approval                           | Python, Machine Learning                |
 
 ---
 
-## 🏅 Certifications
+### 🏅 Certifications
 
-- AWS Certified Cloud Practitioner
-- Python Essentials
-
----
-
-## 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=akshay002-ln&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=akshay002-ln&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=akshay002-ln&theme=tokyonight)
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white](https://img.shields.io/badge/AWS-Certified%20Cloud%20Practitioner-FF9900?style=for-the-badge\&logo=amazonaws\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Salesforce-Agentforce%20Certified-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white](https://img.shields.io/badge/Salesforce-Agentforce%20Certified-00A1E0?style=for-the-badge\&logo=salesforce\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Python-Essentials-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Essentials-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" />
+\</p>
 
 ---
 
-## 🤝 Connect With Me
+### 📊 GitHub Statistics
 
-- **GitHub:** [akshay002-ln](https://github.com/akshay002-ln)
-- **LinkedIn:** [Chatla Akshay](https://www.linkedin.com/in/akshay-chatla-128b75310/)
-- **Email:** [akshaychatla99@gmail.com](mailto:akshaychatla99@gmail.com)
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=akshay002-ln&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=akshay002-ln\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=akshay002-ln&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=akshay002-ln\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+\</p>
+
+\<p align="center">
+&#x20; \<img src="[https://streak-stats.demolab.com?user=akshay002-ln&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=akshay002-ln\&theme=tokyonight\&hide_border=true)" />
+\</p>
 
 ---
 
-⭐ *Thanks for visiting my GitHub profile! Feel free to explore my repositories and connect with me.*
+### 🤝 Connect With Me
+
+\<p align="left">   \<a href="[https://www.linkedin.com/in/akshay-chatla-128b75310/](https://www.linkedin.com/in/akshay-chatla-128b75310/)" target="\_blank">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="mailto\:akshaychatla99\@gmail.com">     \<img src="[https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/akshay002-ln](https://github.com/akshay002-ln)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<b>💡 Learn • Build • Improve • Repeat\</b>
+\</p>
+
+\<p align="center">
+&#x20; Thanks for visiting my profile! ⭐
+\</p>
